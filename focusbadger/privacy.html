@@ -5,79 +5,105 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Focus Badger – Privacy Policy</title>
 <style>
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.6;color:#3e2c23;background:#fff8ef}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.65;color:#3e2c23;background:#fff8ef}
   h1{color:#d9663d;margin-bottom:0} h2{color:#8a4b2a;margin-top:2em} .date{color:#8d7b70;margin-top:4px}
   .box{background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
   hr{border:none;border-top:1px solid #ecd9c6;margin:40px 0} a{color:#d9663d}
+  nav{margin:12px 0 20px;font-size:14px} nav a{margin-right:14px}
 </style>
 </head>
 <body>
 <h1>Focus Badger – Privacy Policy</h1>
-<p class="date">Last updated: 16 December 2026 (version 1.1: ads and TikTok sharing) · App: Focus Badger (sk.focusbadger.app) · Developer: MR and HS Devs · <a href="#sk">Slovenská verzia nižšie</a></p>
+<p class="date">Last updated: 25 December 2026 (version 1.2.0 – Android &amp; iOS) · Apps: <code>sk.focusbadger.app</code> (Android), <code>com.donynko.focusbadger</code> (iOS) · Developer: Jozef Dedík (MR and HS Devs)</p>
+<nav><a href="#sk">Slovenská verzia nižšie</a> · <a href="support.html">Support / Podpora</a> · <a href="./">Home</a></nav>
 
-<div class="box"><strong>Summary:</strong> Focus Badger has no server and no user accounts, and the developer does not collect or sell your personal data. Your progress stays on your phone. <strong>The free version shows ads from Google AdMob</strong>; AdMob (Google) may collect device identifiers such as the advertising ID to show and measure ads. <strong>Premium removes all ads.</strong></div>
+<div class="box"><strong>Summary:</strong> Focus Badger has no server and no user accounts, and the developer does not collect, store or sell your personal data. Your progress stays on your device. <strong>The free version shows occasional interstitial ads from Google AdMob</strong>; AdMob (Google) may collect device identifiers (subject to your consent / Apple App Tracking Transparency choice on iOS) to show and measure ads. <strong>Premium removes all ads</strong>, and sharing on TikTok grants 24 hours without ads.</div>
 
 <h2>Data stored on your device only</h2>
-<p>The app saves the following <strong>only on your phone</strong>:</p>
+<p>The app saves the following <strong>locally on your device</strong>:</p>
 <ul>
   <li>your focus sessions (start/end time, length, whether the cake was finished),</li>
-  <li>your cake collection, coins and items bought with coins,</li>
-  <li>your settings (language, session length, reminder time, list of distracting apps, chosen decorations),</li>
-  <li>a cached list of in-app products you bought (so they work offline).</li>
+  <li>your cake collection, coins, unlocked companions (including Groove Bunny) and bakery items,</li>
+  <li>your settings (language, session length, reminder time, decorations, and on Android your distracting-apps list),</li>
+  <li>your local ad-free bonus timer and a cached list of in-app purchases so they work offline.</li>
 </ul>
-<p>This data never leaves your device through the app. If Android backup is turned on, Android may include it in <strong>your own</strong> Google account backup (Android Auto Backup). That backup is controlled by you and Google; the developer has no access to it. Uninstalling the app or clearing its storage deletes the data.</p>
+<p>This data never leaves your device through our app. If device backup is turned on (Android Auto Backup or iCloud device backup), your operating system may include app data in <strong>your own</strong> cloud backup, controlled by you and Google/Apple. Uninstalling the app or clearing its data deletes everything stored locally.</p>
 
-<h2>Usage access (PACKAGE_USAGE_STATS)</h2>
-<p>If you allow “Usage access”, the app checks <strong>only during a running focus session</strong>, every 1–2 seconds, which app is currently on screen. If it is an app on your distracting list, the badger warns you and, after 5 seconds, the session ends. The name of the foreground app is used in memory only for this check. It is not stored (except that the name of the app that ended a session can be shown to you at that moment) and it is never sent anywhere.</p>
+<h2>Focus session monitoring (Android &amp; iOS)</h2>
+<ul>
+  <li><strong>iOS:</strong> Focus Badger does <strong>not</strong> access Screen Time / Family Controls or monitor other apps. If you leave Focus Badger during an active focus session, the app simply schedules a local warning notification and checks the elapsed time when you return.</li>
+  <li><strong>Android (optional Usage access – <code>PACKAGE_USAGE_STATS</code>):</strong> If you grant Usage access, the app checks only during a running focus session whether an app from your distracting list is in the foreground. The app name is used in memory only for that check and is never transmitted.</li>
+</ul>
 
 <h2>Notifications</h2>
-<p>Notifications (countdown, warning, “cake is ready”, optional daily reminder) are created on your device. You can turn them off in Android settings.</p>
+<p>Focus Badger uses local notifications on your device to alert you when a cake finishes baking, when you leave the app during a focus session, or for an optional daily study reminder you configure. Notification schedules stay on your device; no push notification servers or tokens are used.</p>
 
-<h2>Purchases</h2>
-<p>In-app purchases are processed by <strong>Google Play</strong>. The developer does not receive your payment details. The app asks Google Play which products your Google account owns in order to unlock them (also after reinstalling). Google’s privacy policy applies to Google Play: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2>Advertising (Google AdMob &amp; Apple ATT)</h2>
+<p>The free version of Focus Badger displays occasional interstitial ads (never during an active focus timer) provided by <strong>Google AdMob</strong> (Google LLC / Google Ireland Limited). To deliver, limit and measure ads, the Google Mobile Ads SDK may process device identifiers (Advertising ID on Android, IDFA on iOS if you allow tracking), IP address (for approximate region) and basic ad interaction/diagnostic data.</p>
+<ul>
+  <li><strong>iOS App Tracking Transparency (ATT):</strong> On iOS, the app asks for your permission via Apple's ATT prompt (<code>NSUserTrackingUsageDescription</code>) before accessing IDFA. If you decline, AdMob serves non-personalized / contextual ads.</li>
+  <li><strong>EEA / UK consent:</strong> Where required by law, Google's User Messaging Platform (UMP) asks for your consent before personalized ads are shown.</li>
+  <li><strong>Ad-free options:</strong> Purchasing <strong>Premium</strong> removes all ads permanently. Using the optional <strong>Share on TikTok</strong> button grants 24 hours without ads (up to once every 24 hours).</li>
+</ul>
+<p>Learn more in <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" rel="noopener">How Google uses data in AdMob</a>.</p>
 
-<h2>Advertising (Google AdMob)</h2>
-<p>The free version of Focus Badger shows ads provided by <strong>Google AdMob</strong> (Google Ireland Ltd. / Google LLC): a banner at the bottom of screens outside focus sessions and occasionally a full-screen ad after a session. Ads are never shown during a running focus session, never to Premium users and not during the 24-hour ad-free reward for sharing.</p>
-<p>To show, limit and measure ads and to prevent fraud, the AdMob SDK may collect and process: <strong>device identifiers</strong> (Android advertising ID, app set ID), <strong>IP address</strong> (from which an approximate location can be derived), device and app information (model, OS version, language, app version), ad interaction data (impressions, clicks) and diagnostic data. This data is sent to Google and processed under Google’s policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/technologies/ads">Google advertising</a>.</p>
-<p><strong>Consent (EU/EEA, UK, Switzerland):</strong> on first launch the app shows Google’s consent form (User Messaging Platform). Personalised ads are shown only if you agree; otherwise non-personalised (limited) ads are shown. You can change your choice any time in <em>Settings › Ad privacy choices</em>. You can also reset or delete your advertising ID in Android settings (Settings › Privacy › Ads).</p>
-<p>The developer does not receive any data from AdMob that identifies you personally.</p>
+<h2>Sharing on TikTok</h2>
+<p>The optional “Share on TikTok” feature generates 3 summary images locally on your device from your study stats, cake collection and bakery characters, and hands them to the system share sheet or TikTok app only when you tap the button. Focus Badger does not integrate the TikTok SDK, does not log in to TikTok, and does not receive any data back from TikTok.</p>
 
-<h2>Sharing (TikTok and other apps)</h2>
-<p>When you tap “Share on TikTok”, the app draws up to three pictures on your phone and hands them to TikTok, or – if TikTok is not installed – to the app you pick in the Android share sheet. Focus Badger uploads nothing itself and cannot see whether you post anything. As a thank-you, opening the share gives you 24 hours without ads (at most once per 24 hours) and, the first time, a bonus character; this is stored only on your phone. Anything you post is governed by the privacy policy of the app you share to.</p>
+<h2>In-app purchases (Apple App Store &amp; Google Play)</h2>
+<p>Optional one-time (non-consumable) purchases — <em>Premium</em>, <em>Cozy Cottage Pack</em> and <em>Night Bakery Pack</em> — are processed entirely by <strong>Apple StoreKit / App Store</strong> on iOS or <strong>Google Play Billing</strong> on Android. The developer never sees your payment card or billing details. You can restore previous purchases at any time using the <strong>Restore Purchases</strong> button in the Bakery Shop.</p>
 
-<h2>Children</h2>
-<p>The app is intended for users aged 13 and over and is not directed at children. The developer does not knowingly collect data from children.</p>
-
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be published at this address with a new date.</p>
+<h2>Children's privacy</h2>
+<p>Focus Badger is a general-audience study timer (rated 4+) and does not knowingly collect personal information from children or create user accounts.</p>
 
 <h2>Contact</h2>
-<p>Developer: MR and HS Devs · e-mail: <a href="mailto:prvyucetjedna@gmail.com">prvyucetjedna@gmail.com</a></p>
+<p>Questions about privacy or data: <a href="mailto:prvyucetjedna@gmail.com">prvyucetjedna@gmail.com</a></p>
 
-<hr>
+<hr id="sk">
 
-<h1 id="sk" lang="sk">Zásady ochrany súkromia – Focus Badger</h1>
-<div lang="sk">
-<p class="date">Posledná aktualizácia: 16. decembra 2026 (verzia 1.1: reklamy a zdieľanie na TikTok)</p>
-<div class="box">Aplikácia nemá server ani používateľské účty a vývojár tvoje osobné údaje nezbiera ani nepredáva. Tvoj postup zostáva v telefóne. <strong>Bezplatná verzia zobrazuje reklamy Google AdMob</strong>; AdMob (Google) môže zbierať identifikátory zariadenia, napríklad reklamné ID, aby mohol reklamy zobrazovať a merať. <strong>Premium odstráni všetky reklamy.</strong></div>
-<h2>Údaje uložené len v telefóne</h2>
-<p>Záznamy o sústredeniach, zbierka koláčov, mince a veci kúpené za mince, nastavenia (jazyk, dĺžka sústredenia, pripomienka, zoznam rušivých aplikácií, dekorácie) a zoznam zakúpených produktov (pre offline použitie). Tieto údaje aplikácia nikam neodosiela. Ak máš zapnutú zálohu Androidu, Android ich môže zahrnúť do <strong>tvojej vlastnej</strong> zálohy v účte Google. K tejto zálohe vývojár nemá prístup. Odinštalovaním aplikácie alebo vymazaním jej údajov sa všetko zmaže.</p>
-<h2>Prístup k údajom o používaní</h2>
-<p>Iba počas spusteného sústredenia aplikácia každé 1–2 sekundy zistí, ktorá aplikácia je na obrazovke. Ak je na tvojom zozname rušivých aplikácií, jazvec ťa upozorní a po 5 sekundách sa sústredenie ukončí. Táto informácia sa neukladá a nikam sa neodosiela.</p>
-<h2>Upozornenia</h2>
-<p>Upozornenia (odpočet, varovanie, „koláč je hotový“, denná pripomienka) vznikajú v telefóne. Vypneš ich v nastaveniach Androidu.</p>
-<h2>Nákupy</h2>
-<p>Nákupy spracúva <strong>Google Play</strong>, platobné údaje vývojár nevidí. Aplikácia sa Google Play pýta, ktoré produkty vlastní tvoj účet Google, aby ich odomkla.</p>
-<h2>Reklamy (Google AdMob)</h2>
-<p>Bezplatná verzia zobrazuje reklamy <strong>Google AdMob</strong>: banner v spodnej časti obrazoviek mimo sústredenia a občas reklamu na celú obrazovku po sústredení. Počas sústredenia, používateľom Premium a počas 24-hodinovej odmeny za zdieľanie sa reklamy nezobrazujú.</p>
-<p>Na zobrazovanie, obmedzovanie a meranie reklám a ochranu pred podvodmi môže SDK AdMob zbierať a spracúvať: <strong>identifikátory zariadenia</strong> (reklamné ID Androidu, app set ID), <strong>IP adresu</strong> (z ktorej sa dá odvodiť približná poloha), údaje o zariadení a aplikácii, údaje o interakcii s reklamami a diagnostické údaje. Tieto údaje sa odosielajú spoločnosti Google a spracúvajú podľa jej zásad: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-<p><strong>Súhlas (EÚ/EHP, UK, Švajčiarsko):</strong> pri prvom spustení sa zobrazí formulár súhlasu Google. Prispôsobené reklamy sa zobrazujú len s tvojím súhlasom, inak sa zobrazujú neprispôsobené reklamy. Voľbu môžeš kedykoľvek zmeniť v <em>Nastavenia › Súhlas s reklamami</em>. Reklamné ID môžeš resetovať alebo odstrániť v nastaveniach Androidu.</p>
-<h2>Zdieľanie (TikTok a iné aplikácie)</h2>
-<p>Tlačidlo „Zdieľať na TikTok“ vytvorí v telefóne až tri obrázky a odovzdá ich TikToku, alebo – ak TikTok nemáš – aplikácii, ktorú vyberieš v systémovom zdieľaní. Focus Badger sám nič nenahráva a nevidí, či niečo zverejníš. Ako poďakovanie získaš za otvorenie zdieľania 24 hodín bez reklám (najviac raz za 24 hodín) a prvýkrát aj bonusovú postavičku; ukladá sa to len v telefóne.</p>
-<h2>Deti</h2>
-<p>Aplikácia je určená pre používateľov od 13 rokov. Od nikoho, ani od detí, vedome nezbiera žiadne údaje.</p>
+<h1>Focus Badger – Zásady ochrany súkromia</h1>
+<p class="date">Posledná aktualizácia: 25. decembra 2026 (verzia 1.2.0 – Android a iOS) · Aplikácie: <code>sk.focusbadger.app</code> (Android), <code>com.donynko.focusbadger</code> (iOS) · Vývojár: Jozef Dedík (MR and HS Devs)</p>
+
+<div class="box"><strong>Zhrnutie:</strong> Focus Badger nemá server ani používateľské účty a vývojár nezbiera, neukladá ani nepredáva vaše osobné údaje. Váš pokrok zostáva v zariadení. <strong>Bezplatná verzia zobrazuje občasné celoobrazovkové (interstitial) reklamy z Google AdMob</strong>; AdMob (Google) môže na zobrazovanie a meranie reklám používať identifikátory zariadenia (na iOS len s vaším súhlasom cez App Tracking Transparency). <strong>Premium odstráni všetky reklamy</strong> a zdieľanie na TikToku dá 24 hodín bez reklám.</div>
+
+<h2>Údaje uložené len vo vašom zariadení</h2>
+<p>Aplikácia ukladá <strong>lokálne vo vašom zariadení</strong> iba:</p>
+<ul>
+  <li>vaše sústredenia (čas začiatku/konca, dĺžku a či sa torta dopiekla),</li>
+  <li>vašu zbierku tort, mince, odomknutých kamarátov (vrátane Tanečného zajka) a predmety v pekárni,</li>
+  <li>vaše nastavenia (jazyk, dĺžku sedenia, čas pripomienky, výzdobu a na Androide zoznam rušivých appiek),</li>
+  <li>časovač 24-hodinového bonusu bez reklám a lokálnu pamäť zakúpených balíčkov, aby fungovali aj offline.</li>
+</ul>
+<p>Tieto údaje cez našu aplikáciu nikdy neopúšťajú vaše zariadenie. Ak máte zapnutú zálohu systému (Android Auto Backup alebo iCloud záloha), systém ich môže zahrnúť do <strong>vašej vlastnej</strong> zálohy, ku ktorej vývojár nemá prístup. Odinštalovaním aplikácie alebo vymazaním jej dát sa údaje zmažú.</p>
+
+<h2>Kontrola sústredenia (Android a iOS)</h2>
+<ul>
+  <li><strong>iOS:</strong> Focus Badger <strong>nepoužíva</strong> Screen Time / Family Controls ani nesleduje iné aplikácie. Ak počas pečenia odídete z aplikácie, zobrazí sa jemné lokálne upozornenie a pri návrate sa overí uplynulý čas.</li>
+  <li><strong>Android (voliteľný Prístup k používaniu – <code>PACKAGE_USAGE_STATS</code>):</strong> Ak povolíte toto oprávnenie, aplikácia iba počas bežiaceho sústredenia overuje, či nie je na obrazovke aplikácia z vášho zoznamu rušivých appiek. Názov appky sa používa len v pamäti a nikam sa neposiela.</li>
+</ul>
+
+<h2>Upozornenia (notifikácie)</h2>
+<p>Aplikácia používa výhradne lokálne upozornenia v zariadení (dopečenie torty, upozornenie pri odchode počas pečenia, voliteľná denná pripomienka). Nepoužívame žiadne push servery ani notifikačné tokeny.</p>
+
+<h2>Reklamy (Google AdMob a Apple ATT)</h2>
+<p>Bezplatná verzia zobrazuje občasné celoobrazovkové reklamy (nikdy počas bežiaceho časovača) od <strong>Google AdMob</strong> (Google LLC / Google Ireland Limited). SDK Google Mobile Ads môže spracúvať identifikátory zariadenia (Advertising ID na Androide, IDFA na iOS po vašom súhlase), IP adresu (pre približnú polohu) a základné diagnostické údaje reklám.</p>
+<ul>
+  <li><strong>Apple App Tracking Transparency (ATT na iOS):</strong> Aplikácia sa pýta na váš súhlas pred prístupom k IDFA. Ak sledovanie odmietnete, zobrazujú sa len nepersonalizované reklamy.</li>
+  <li><strong>Súhlas v EHP / UK:</strong> Kde to vyžaduje zákon, zobrazí sa formulár Google UMP.</li>
+  <li><strong>Bez reklám:</strong> Jednorazový nákup <strong>Premium</strong> odstráni všetky reklamy natrvalo. Voliteľné <strong>Zdieľanie na TikTok</strong> dá 24 hodín bez reklám (max 1× za 24 hodín).</li>
+</ul>
+<p>Viac informácií: <a href="https://policies.google.com/privacy" rel="noopener">Zásady ochrany súkromia Google</a> a <a href="https://support.google.com/admob/answer/6128543" rel="noopener">Ako Google používa údaje v AdMob</a>.</p>
+
+<h2>Zdieľanie na TikTok</h2>
+<p>Voliteľná funkcia „Zdieľať na TikTok“ vytvorí lokálne vo vašom zariadení 3 obrázky (dnešný pokrok, zbierka tort, zvieratká) a odovzdá ich systémovému oknu zdieľania alebo aplikácii TikTok až po vašom ťuknutí. Aplikácia neobsahuje TikTok SDK, neprihlasuje sa do TikToku a nezískava z neho žiadne údaje.</p>
+
+<h2>Nákupy v aplikácii (Apple App Store a Google Play)</h2>
+<p>Voliteľné jednorazové (nekonzumné) nákupy — <em>Premium</em>, <em>Balíček Útulná chalúpka</em> a <em>Balíček Nočná pekáreň</em> — spracúva výlučne <strong>Apple StoreKit / App Store</strong> (na iOS) alebo <strong>Google Play Billing</strong> (na Androide). Vývojár nikdy nevidí údaje o vašej platobnej karte. Zakúpené položky si kedykoľvek obnovíte tlačidlom <strong>Obnoviť nákupy</strong> v Obchode.</p>
+
+<h2>Ochrana súkromia detí</h2>
+<p>Focus Badger je študijný časovač pre všetky vekové kategórie (4+) a vedome nezbiera osobné údaje od detí ani nevytvára účty.</p>
+
 <h2>Kontakt</h2>
-<p>Vývojár: MR and HS Devs · e-mail: <a href="mailto:prvyucetjedna@gmail.com">prvyucetjedna@gmail.com</a></p>
-</div>
+<p>Otázky k ochrane súkromia: <a href="mailto:prvyucetjedna@gmail.com">prvyucetjedna@gmail.com</a></p>
 </body>
 </html>
